@@ -1,0 +1,16 @@
+name: Publish release
+on:
+  push:
+    paths: [".github/workflows/release.yml", "tools/publish_release.sh"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash tools/publish_release.sh v1.0.0
