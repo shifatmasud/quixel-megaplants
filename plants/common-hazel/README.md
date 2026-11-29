@@ -14,6 +14,16 @@ Free plant pack from Quixel, published on Fab. This folder holds the USD downloa
 | **SHA-256** | `cc4e2091f63fab487e19358df1600c71150c163c0a8fea1444afc72e7822ee3c` |
 | **Storage** | 10 chunk file(s): `tree_common_hazel_01_usd.zip.b64.001` … `tree_common_hazel_01_usd.zip.b64.010` |
 
+## Direct download
+
+No clone needed — straight from the GitHub Release [`v1.0.0`](https://github.com/shifatmasud/quixel-megaplants/releases/tag/v1.0.0):
+
+```bash
+curl -LO https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/tree_common_hazel_01_usd.zip
+```
+
+Pattern: `https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/<archive>.zip` (see the [root README](../../README.md#direct-download-no-clone-no-decoding) for every archive).
+
 ## Rebuild the zip
 
 ```bash

@@ -14,6 +14,16 @@ Free plant pack from Quixel, published on Fab. This folder holds the USD downloa
 | **SHA-256** | `ee4c009f64f4607369335664964cfcdc38e1c48f8438ef5bb87309d0eb57643f` |
 | **Storage** | 13 chunk file(s): `tree_yoshino_cherry_01_usd.zip.b64.001` … `tree_yoshino_cherry_01_usd.zip.b64.013` |
 
+## Direct download
+
+No clone needed — straight from the GitHub Release [`v1.0.0`](https://github.com/shifatmasud/quixel-megaplants/releases/tag/v1.0.0):
+
+```bash
+curl -LO https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/tree_yoshino_cherry_01_usd.zip
+```
+
+Pattern: `https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/<archive>.zip` (see the [root README](../../README.md#direct-download-no-clone-no-decoding) for every archive).
+
 ## Rebuild the zip
 
 ```bash

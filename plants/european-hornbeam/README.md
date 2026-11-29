@@ -14,6 +14,16 @@ Free plant pack from Quixel, published on Fab. This folder holds the USD downloa
 | **SHA-256** | `c0c75dad3c86a4ee04f65211bd3868b45a3ba3a20f66875224691c7243b6cae9` |
 | **Storage** | > **Note:** Fab's European Hornbeam listing serves the same archive as [Megaplants: English Oak](../english-oak/) — `tree_english_oak_forest_01_usd.zip` (114.0 MB, SHA-256 `c0c75dad3c86a4ee04f65211bd3868b45a3ba3a20f66875224691c7243b6cae9`). The file name inside Fab's Hornbeam listing is `tree_english_oak_forest_01_usd.zip`, identical bytes. The chunks therefore live in [`../english-oak/`](../english-oak/) and are not duplicated here. |
 
+## Direct download
+
+No clone needed — straight from the GitHub Release [`v1.0.0`](https://github.com/shifatmasud/quixel-megaplants/releases/tag/v1.0.0):
+
+```bash
+curl -LO https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/tree_english_oak_forest_01_usd.zip
+```
+
+Pattern: `https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/<archive>.zip` (see the [root README](../../README.md#direct-download-no-clone-no-decoding) for every archive).
+
 ## Rebuild the zip
 
 ```bash

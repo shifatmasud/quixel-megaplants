@@ -14,6 +14,16 @@ Free plant pack from Quixel, published on Fab. This folder holds the USD downloa
 | **SHA-256** | `30188d032bda012c8cf60ac8e1996f1de58e97f356fce40358a21b97729b4e79` |
 | **Storage** | 3 chunk file(s): `tree_aleppo_pine_01_usd.zip.b64.001` … `tree_aleppo_pine_01_usd.zip.b64.003` |
 
+## Direct download
+
+No clone needed — straight from the GitHub Release [`v1.0.0`](https://github.com/shifatmasud/quixel-megaplants/releases/tag/v1.0.0):
+
+```bash
+curl -LO https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/tree_aleppo_pine_01_usd.zip
+```
+
+Pattern: `https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/<archive>.zip` (see the [root README](../../README.md#direct-download-no-clone-no-decoding) for every archive).
+
 ## Rebuild the zip
 
 ```bash

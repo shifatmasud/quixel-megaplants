@@ -14,6 +14,16 @@ Free plant pack from Quixel, published on Fab. This folder holds the USD downloa
 | **SHA-256** | `2ee57e457891a340ebfabc8ca572399c4a73acc3388e086c6935fab8c621ff03` |
 | **Storage** | 22 chunk file(s): `tree_goat_willow_01_usd.zip.b64.001` … `tree_goat_willow_01_usd.zip.b64.022` |
 
+## Direct download
+
+No clone needed — straight from the GitHub Release [`v1.0.0`](https://github.com/shifatmasud/quixel-megaplants/releases/tag/v1.0.0):
+
+```bash
+curl -LO https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/tree_goat_willow_01_usd.zip
+```
+
+Pattern: `https://github.com/shifatmasud/quixel-megaplants/releases/download/v1.0.0/<archive>.zip` (see the [root README](../../README.md#direct-download-no-clone-no-decoding) for every archive).
+
 ## Rebuild the zip
 
 ```bash
